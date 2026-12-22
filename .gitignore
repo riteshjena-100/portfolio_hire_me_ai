@@ -8,5 +8,14 @@ wheels/
 
 # Virtual environments
 .venv
+**/.venv
 .env
+**/.env
 
+# Browser cookie exports — these are live login sessions, never commit them
+cookies.txt
+*cookies*.txt
+**/cookies.txt
+
+# VS Code
+.vscode/
